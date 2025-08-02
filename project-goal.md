@@ -1,4 +1,4 @@
-## Initialize Angular application with routing and components
+# Initialize Angular application with routing and components
 
 - Added app configuration with HTTP client and router setup.
 - Created routing module with lazy-loaded components for home and todos.
