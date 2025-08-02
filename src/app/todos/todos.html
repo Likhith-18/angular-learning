@@ -1,0 +1,17 @@
+<h3>Todos List</h3>
+
+<form>
+  <label for="">Filter Todos</label>
+  <input
+    name="searchTerm"
+    [(ngModel)]="searchTerm"
+    placeholder="Search todos here...."
+    type="text"
+  />
+</form>
+
+<ul class="todos">
+  @for (todo of todoItems() | fitlerTodo: searchTerm(); track todo.id) {
+  <app-todo-item (todoToggled)="updateTodoItem($event)" [todo]="todo" />
+  }
+</ul>
